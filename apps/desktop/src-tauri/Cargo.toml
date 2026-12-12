@@ -1,6 +1,6 @@
 [package]
 name = "prot-desktop"
-version = "0.2.1"
+version = "0.3.0"
 description = "prot developer service control plane"
 edition = "2021"
 
